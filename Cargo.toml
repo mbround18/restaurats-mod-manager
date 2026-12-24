@@ -23,7 +23,7 @@ walkdir = "2.5.0"
 anyhow = "1.0.100"
 thiserror = "2.0.17"
 reqwest = { version = "0.13.1", features = ["json"] }
-rfd = "0.17.2"
+rfd = "0.18.0"
 directories = "6.0.0"
 image = { version = "0.25.9", default-features = false, features = [
     "png",
