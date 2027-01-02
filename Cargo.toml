@@ -12,7 +12,7 @@ name = "restaurats-mod-manager"
 path = "src/main.rs"
 
 [dependencies]
-eframe = { version = "0.33.3", default-features = false, features = [
+eframe = { version = "0.38.0", default-features = false, features = [
     "glow",
     "default_fonts",
 ] }
